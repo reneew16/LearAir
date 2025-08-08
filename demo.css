@@ -1,0 +1,176 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #fff;
+    color: #222;
+  }
+  
+  .topbar {
+    background-color: #003366;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo {
+    height: 28px;
+  }
+  
+  .hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+  }
+  
+  .hero-text {
+    max-width: 50%;
+  }
+  
+  .hero h1 {
+    font-size: 3rem;
+    color: #003366;
+    margin-bottom: 10px;
+  }
+  
+  .slogan {
+    font-family: 'Caveat', cursive;
+    font-size: 2rem;
+    margin-bottom: 24px;
+  }
+  
+  .hero p {
+    font-size: 1.1rem;
+    margin-bottom: 16px;
+  }
+  
+  .small-note {
+    font-family: 'Caveat', cursive;
+    font-size: 15px;
+    margin-top: 20px;
+  }
+  
+  .btn-primary {
+    display: inline-block;
+    background-color: #4a6fa5;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+  }
+  
+  .hero-image img {
+    width: 400px;
+    border-radius: 50%;
+  }
+  
+  .problem-section {
+    background-color: #6e8fad;
+    color: white;
+    padding: 60px 40px;
+    text-align: center;
+  }
+  
+  .problem-section h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 1.8rem;
+    margin-bottom: 16px;
+  }
+  
+  .problem-section .underline {
+    text-decoration: underline;
+  }
+  
+  .solution-section {
+    padding: 60px 80px;
+    text-align: center;
+  }
+  
+  .solution-title {
+    font-family: 'Caveat', cursive;
+    font-size: 2rem;
+    margin-bottom: 8px;
+  }
+  
+  .solution-content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 60px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+  }
+  
+  .mockup-img img {
+    width: 560px;
+  }
+  
+  .benefits {
+    text-align: left;
+    font-size: 1.1rem;
+    list-style: none;
+    padding: 0;
+  }
+  
+  .benefits li {
+    margin-bottom: 12px;
+  }
+  
+  .feature-cards {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+  }
+  
+  .feature-cards img {
+    max-width: 1000px;
+    width: 90%;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  }
+  
+  .testimonial-section {
+    padding: 80px 40px;
+    text-align: center;
+  }
+  
+  .testimonial-title {
+    font-family: 'Caveat', cursive;
+    font-size: 2rem;
+    margin-bottom: 40px;
+  }
+  
+  .testimonials {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+  
+  .testimonial-box {
+    background-color: #e6eef8;
+    border: 2px solid #5a7fa6;
+    padding: 24px;
+    border-radius: 10px;
+    max-width: 400px;
+    font-size: 1rem;
+  }
+  
+  .stars {
+    font-size: 1.5rem;
+    color: #003366;
+    margin-bottom: 12px;
+  }
+  
+  .attribution {
+    font-style: italic;
+    margin-top: 8px;
+  }
+  
+  .cta p {
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+  }
+  
